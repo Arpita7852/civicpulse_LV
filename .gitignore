@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CivicPulse: client data must never be committed
+data/raw/
+data/staging/
+*.parquet
+*.duckdb
+.env
